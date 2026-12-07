@@ -24,6 +24,10 @@
   .btn:hover{background:var(--brand-d)}
   .btn .domain{display:block;font-size:13px;font-weight:500;opacity:.9;margin-top:2px}
   .btn:last-child{margin-bottom:0}
+  .btn.school{background:#1d4ed8}
+  .btn.school:hover{background:#1e40af}
+  .tag{display:inline-block;font-size:12px;font-weight:700;background:#fff;color:#1d4ed8;
+       border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px}
   .note{background:var(--warnbg);border:1px solid var(--warnline);color:var(--warn);
         font-size:13px;padding:11px 13px;border-radius:9px;margin-top:14px;line-height:1.7}
   h2{font-size:16px;margin:0 0 10px}
@@ -55,6 +59,11 @@
       @aiep.gbe.kr 계정으로 열기
     </a>
 
+    <a class="btn school" href="https://script.google.com/a/macros/gyeongju.hs.kr/s/AKfycbzhy8wATwT2WM4sqwB_BzRSi0JKnc_eHV-BsuGgj1oR4ebjkHIMdv4f6FZjtm37mkIp/exec">
+      @gyeongju.hs.kr 계정으로 열기<span class="tag">경주고 전용</span>
+      <span class="domain">경주고등학교 선생님만 사용할 수 있습니다 (@gyeongju.hs.kr 계정으로만 열림)</span>
+    </a>
+
     <div class="note">
       버튼을 눌렀을 때 권한 요청이나 로그인 화면이 뜨면, <b>해당 도메인 계정으로 로그인되어 있는지</b> 확인하세요.
       다른 도메인 계정으로는 열리지 않습니다. 처음 한 번은 권한 허용이 필요합니다.
@@ -63,7 +72,7 @@
     <div class="note" style="background:#fce8e6;border-color:#f3b9b2;color:#a8392c">
       <b>“현재 파일을 열 수 없습니다 / 주소를 확인한 다음 다시 시도해 주세요”</b> 같은 Google Drive 화면이 뜨나요?
       이는 페이지 오류가 아니라, <b>버튼과 다른 도메인 계정으로 로그인된 상태</b>라는 뜻입니다.
-      누른 버튼에 맞는 계정(@sc.gyo6.net 또는 @aiep.gbe.kr)으로 다시 로그인한 뒤, 이 페이지에서 버튼을 다시 눌러주세요.
+      누른 버튼에 맞는 계정(@sc.gyo6.net, @aiep.gbe.kr, @gyeongju.hs.kr 중 하나)으로 다시 로그인한 뒤, 이 페이지에서 버튼을 다시 눌러주세요.
       여러 구글 계정을 함께 쓰는 경우, 브라우저 오른쪽 위 프로필에서 계정을 전환하거나 시크릿 창에서 해당 계정으로만 로그인하면 가장 확실합니다.
     </div>
   </div>
